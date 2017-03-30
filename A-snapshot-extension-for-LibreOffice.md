@@ -9,7 +9,7 @@ There's already a built in, timed snapshot feature in LibreOffice; see `Tools` `
 
 This extension adds one-click snapshots to your menus.
 
-### Features ###
+### Features
 
 ![LibreOffice Menu Bar Icon](https://github.com/TopView/AnnotatedBackups/blob/master/Icons/AnnotatedBackups.gif)
 
@@ -25,14 +25,18 @@ This extension adds one-click snapshots to your menus.
 
 * **Flexible** - Backs up into either relative backup folders (relative to your project's current path) or into a common, shared, absolute-path based, folder.
 
-**Example** - If your current Writer (Text) document is named _MyTest.odt_, then each time you click the AnnotatedBackups icon a
+### Example
+
+If your current Writer (Text) document is named _MyTest.odt_, then each time you click the AnnotatedBackups icon a
 backup can be saved to both "_Backups/MyTest--2017-10-10_17:25:36 MyComment.odt_" and "_Backups/MyTest--2017-10-10_17:25:36 MyComment.doc_" (assuming a relative backup path, that both .otd and .doc are selected for Writer, and that you add "MyComment" to the backup filename when prompted.)
 
-**Installation and setup** - Download the zip file, unpack it, open it with a wide format text editor, and follow the instructions in it. Suggest using Kate (Linux) or Notepad++ (windows).
+### Installation and setup 
+Download the zip file, unpack it, open it with a wide format text editor, and follow the instructions in it. Suggest using Kate (Linux) or Notepad++ (windows).
 
 ---------
 
-**Credits** - Rewritten from earlier work named AutomaticBackup by [squenson's](https://forum.openoffice.org/en/forum/viewtopic.php?f=21&t=23531), extended by 
+### Credits
+Rewritten from earlier work named AutomaticBackup by [squenson's](https://forum.openoffice.org/en/forum/viewtopic.php?f=21&t=23531), extended by 
 [ratslinger](https://ask.libreoffice.org/en/question/88856/suggeston-for-location-of-backup-files/?answer=89030#post-id-89030).  
 
 To distinguish this new version I renamed it **AnnotatedBackup** but stuck with the original next sub-version number.
