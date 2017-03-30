@@ -1,5 +1,3 @@
-## **AnnotatedBackups**  - A snapshot extension for LibreOffice ##
-
 Fundamentally, there are two very different backup approaches, and you should probably be using both.
 
 * _Timed snapshots_ - Protect you when you forget to make checkpoints as you work towards step 1.
