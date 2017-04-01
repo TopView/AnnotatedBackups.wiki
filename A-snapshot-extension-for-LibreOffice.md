@@ -7,11 +7,11 @@ Each serves different purposes.  Neither is a replacement for the other.
 
 There's already a built in, timed snapshot feature in LibreOffice; see `Tools` `Options...` `Load/Save` `General` `Save` `Save AutoRecovery information every N minutes.`
 
-This extension adds on-demand snapshots to your menus for Base.  (Future support was retracted for, but is hoped for Calc, Draw, Impress, and Writer.)
+This extension adds a "Save & Backup", on-demand snapshots tool to your Standard Toolbar.
 
 ### Features
 ![LibreOffice Menu Bar Icon](https://github.com/TopView/AnnotatedBackups/blob/master/Icons/AnnotatedBackups.gif)
-* **One button** - Adds a backup button to your LibreOffice Base menus _(next to "Save-As")_. 
+* **One button** - Adds a "Save & Backup" button to your LibreOffice Standard Toolbars _(next to "Save-As")_. 
 
 
 * **Optional annotations** - Allows you to optionally add a short comment to your backup's filename to record exactly what your project's state was in at the time of the backup.  _(Contrast this to timed backups which snapshot random points in time, and thus capture random states.)_
@@ -20,18 +20,17 @@ This extension adds on-demand snapshots to your menus for Base.  (Future support
 
 * **Auto-purge** - Backups are time-stamped and can be limited to a fixed number of saved older versions (by setting iMaxCopies).
 
-* **Flexible** - Backs up into either relative backup folders (relative to your project's current path) or into a common, shared, absolute-path based, folder.
+* **Flexible** - Backs up into either relative backup folders (recommended, and relative to your project's current path) or into a common, shared, absolute-path based, folder (not recommended).
 
-Future support planned for Calc, Draw, Impress, & Writer:  Multi-format - Each backup can be saved to several different Save-as or Export formats at the same time, e.g. Calc gets saved to both .ods and .xlsx.
+* **Multi-format** - Each backup can be saved to several different Save-as or Export formats at the same time, e.g. Calc gets saved to both .ods and .xlsx.
 
 ### Example 
-[!! needs editing .. wait for possible bug fixes first]
 
-If your current Writer (Text) document is named _MyTest.odt_, then each time you click the AnnotatedBackups icon a
+If your current Writer (Text) document is named _MyTest.odt_, then each time you click the Save & Backup icon a
 backup can be saved to both "_Backups/MyTest--2017-10-10_17:25:36 MyComment.odt_" and "_Backups/MyTest--2017-10-10_17:25:36 MyComment.doc_" (assuming a relative backup path, that both .otd and .doc are selected for Writer, and that you add "MyComment" to the backup filename when prompted.)
 
 ### Installation and setup 
-Download the zip file, unpack it, open it with a wide format text editor, and follow the instructions in it. Suggest using Kate (Linux) or Notepad++ (windows).
+Download the AnnotatedBackups.bas and icons/AnnotatedBackups.gif.  Open AnnotatedBackups.bas with a wide format text editor, and follow the instructions in it.  Suggest using Kate (Linux) or Notepad++ (windows).
 
 ---------
 
