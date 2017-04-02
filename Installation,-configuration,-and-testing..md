@@ -26,7 +26,7 @@ To install this there are a number of important steps, please so follow along cl
 
 
 ***
-#### 2) Paste the Basic code into the newly created libraries:
+#### 2) Paste the Basic code into the newly created modules:
   * a) Make sure the Object Catalog pane is open, using this button:  
 
     ![Object pane opening button](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Object%20Catalog%20toggle.png)
