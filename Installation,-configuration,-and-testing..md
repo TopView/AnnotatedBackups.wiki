@@ -61,7 +61,9 @@ To install this there are a number of important steps, please so follow along cl
 
       ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%203%20Code%20Setup/Set%20GETiMaxCopies%20%26%20GETsPath.png)
 
-    * You can change "AnnotatedBackups" to any path you like.  You can also set it to "" (empty string) to put the backups in the same folder as your document.  (For backward comparability a leading slash is ignored.)
+    * You can change "AnnotatedBackups" to any path you like.  You can also set it to "" (empty string) to put the backups in the same folder as your document.  
+
+      **Windows:** Make sure this is a valid subdirectory name, i.e. to help get you started, don't use these illegal letters:  \ : * ? " < > | .  There are also some other names with legal letters that are illegal so you've been warned.  (For backward comparability a leading slash is ignored.)
 
   * b) Similarly set 'GET iMaxCopies' - this is the maximum number of backups saved of any one document.  
     * In the Object Catalog pain double click on GETiMaxCopies (under My Macros & Dialogs | Standard | AnnotatedBackupsSettings)  
