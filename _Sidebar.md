@@ -10,6 +10,8 @@
 
 * [Tested on](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
 
+* [Known issues](https://github.com/TopView/AnnotatedBackups/wiki/Known-issues)
+
 * [Credits](https://github.com/TopView/AnnotatedBackups/wiki/Credits)
 
 * [Development goals, changes, style, indenting, sorting etc.](https://github.com/TopView/AnnotatedBackups/wiki/Goals,-changes,-style,-indenting,-sorting-etc.)
