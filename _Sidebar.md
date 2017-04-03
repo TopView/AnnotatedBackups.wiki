@@ -12,7 +12,7 @@
 
 * [Tested on](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
 
-* [Known issues](https://github.com/TopView/AnnotatedBackups/wiki/Known-issues)
+* [Known issues](https://github.com/TopView/AnnotatedBackups/issues)
 
 * [Credits](https://github.com/TopView/AnnotatedBackups/wiki/Credits)
 
