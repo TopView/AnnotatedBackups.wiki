@@ -1,7 +1,8 @@
 ### EasyTrieve
 **1.5.11**  
-Moved dialog to ask for comment sooner, so can cancel without saving  
-Made more windows friendly by removing illegal filename characters from comments and timestamp
+Moved dialog to ask for comment sooner, so can cancel without saving.  
+Made more windows friendly by removing illegal filename characters from comments and timestamp.  
+Removed unnecessary canceled dialog.  
 
 **1.5.10**  
 Moved SETTINGS 				to 'AnnotatedBackupsSettings.bas' in AnnotatedBackupsSettings Module, so settings are not lost when updating.  
@@ -11,28 +12,28 @@ Moved Terms 		comments 	to GitHub Wiki: Glossary of Terms.
 Moved HISTORY 		comments 	to 'Change notes.txt'  
 
 **1.5.09**  
-Removed possibly corruptive absolute path option.
+Removed possibly corruptive absolute path option.  
 
 **1.5.08**  
-Renamed Icon's Tool Tip from 'AnnotatedBackups' to 'Save & Backup', which more accurately says what is done when the button is pressed.
+Renamed Icon's Tool Tip from 'AnnotatedBackups' to 'Save & Backup', which more accurately says what is done when the button is pressed.  
 
 **1.5.07**  
 Fixed unravel of oDoc so it only unravels Base Forms, not new documents.  
 Recomends relative path mode.  Cautions against absolute path mode.  
-Added initial support for Math module.
+Added initial support for Math module.  
 
 **1.5.06**  
 Fixes minor display issue.  Counts only my open Base Forms which might need to be closed, not all open Base Forms.  
 
 **1.5.05**  
-Default iMaxCopies: 50
+Default iMaxCopies: 50  
 
 **1.5.04**  
-Default backup path: /AnnotatedBackups (relative)
+Default backup path: /AnnotatedBackups (relative)  
 
 **1.5.03**  
 Corrected Annotated name spelling.  lol, really!  
-Added warning for those using AutomaticBackup to use a new backup path
+Added warning for those using AutomaticBackup to use a new backup path  
 
 **1.5.02**  
 Reformatted for wide screens (additional styling comments are foun at end of code below),  
@@ -46,18 +47,18 @@ Slightly reformatted timestamp,
 Added annotation capiability,  
 Allow it to backup from Base even if inside of a Form,  
 Fixed bug in older backup purging, and  
-Added new installation and usage notes.
+Added new installation and usage notes.  
 
 
 ### ratslinger:
 **1.4**  
 2017-03-01  
-Added procedure to auto-remove older backups.
+Added procedure to auto-remove older backups.  
 
 ### squenson:
 **1.3**  
 2009-10-10  
-Now works with Windows XP and Linux (Ubuntu) file path format containing "/" or "\".
+Now works with Windows XP and Linux (Ubuntu) file path format containing "/" or "\".  
 
 **1.2**  
 2007-04-16  
