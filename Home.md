@@ -1,1 +1,1 @@
-Welcome to the AnnotatedBackups wiki!
+**AnnotatedBackups**, on-demand "Save & Backup", a snapshot extension for LibreOffice.
