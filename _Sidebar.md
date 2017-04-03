@@ -6,6 +6,8 @@
 
 * [Example](https://github.com/TopView/AnnotatedBackups/wiki/Example)
 
+* [Versions](https://github.com/TopView/AnnotatedBackups/wiki/Current-version-number-and-change-notes)
+
 * [Installation, configuration, and testing.](https://github.com/TopView/AnnotatedBackups/wiki/Installation,-configuration,-and-testing.)
 
 * [Tested on](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
