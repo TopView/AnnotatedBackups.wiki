@@ -1,4 +1,4 @@
-To install this there are a number of important steps, so please follow along closely.  (In the future I hope to automate this by creating a LibreOffice Extension.)
+To install this there are a number of important steps, so please follow along closely.
 
 
 ***
