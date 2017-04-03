@@ -1,7 +1,7 @@
 ### EasyTrieve
 **1.5.11**  
 Moved dialog to ask for comment sooner, so can cancel without saving.  
-Made more windows friendly by removing illegal filename characters from comments and timestamp.  
+Removed illegal filename characters from comments and timestamp.  
 Removed unnecessary canceled dialog.  
 
 **1.5.10**  
