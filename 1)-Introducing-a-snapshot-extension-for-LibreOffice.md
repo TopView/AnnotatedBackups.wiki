@@ -33,6 +33,8 @@ LibreOffice already has a built in **timed** snapshot feature; see `Tools` `Opti
 
 * **Multi-format** - For experts: Each backup can be saved to several different Save-as or Export formats at the same time, e.g. your Calc document can get saved to both .ods and .xlsx at the same time.
 
+* **Separate Settings file** - To make updating easier.
+
 
 ### Example 
 
