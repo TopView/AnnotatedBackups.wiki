@@ -15,6 +15,8 @@ Each serves different purposes.  Neither is a replacement for the other.
 
 * On demand backups can hold a comment to say how things were when the backup was made.  So a month from now if you're looking for when something mysteriously got broken, it is easier to sift through your many backups with some intelligence, other than just date and time.
 
+* And if you have to save a system that is bad, you can note down what the nature of the trouble is.
+
 LibreOffice already has a built in **timed** snapshot feature; see `Tools` `Options...` `Load/Save` `General` `Save` `Save AutoRecovery information every N minutes.`  _Also if you're looking for another timed backup option see this:
 https://ask.libreoffice.org/en/question/75460/libo-515-on-debian-85-writer-close-without-asking-to-save-in-need-of-an-automatic-incremental-saving-function/_
 
