@@ -50,4 +50,6 @@ Set editor to 4 column tabs, fixed with font, wide screen.
 > Russian-English dictionary that was already sorted in alphabetic order on magnetic tape.[4] After recognizing that his 
 > first idea, ***insertion sort***, would be slow, he quickly came up with a new idea that was Quicksort." - ref, see "History" at https://en.wikipedia.org/wiki/Quicksort
 
-	-I am grateful to a book on the elements of coding style I was forced to read 30 years ago which first got me thinking about non-functional coding style.
+
+***
+I am grateful to a book on the elements of coding style I was forced to read 30 years ago which first got me thinking about non-functional coding style.
