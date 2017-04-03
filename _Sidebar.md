@@ -1,6 +1,6 @@
 **[Home](https://github.com/TopView/AnnotatedBackups/wiki)**
 
-* [What and why?](https://github.com/TopView/AnnotatedBackups/wiki/What-and-why%3F)
+* [Why?](https://github.com/TopView/AnnotatedBackups/wiki/Why%3F)
 
 * [Features](https://github.com/TopView/AnnotatedBackups/wiki/Features)
 
