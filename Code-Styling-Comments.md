@@ -1,6 +1,6 @@
 Set editor to 4 column tabs, fixed with font, wide screen.
 
-* Goals: Good code is many things, but for me it's easy to read, and easy to see if it's working properly.
+* Goals: I think good code is many things, but for me, it's **easy to read**, and **easy to see if it's working properly**.
 
 * Test procedures included: I have deliberately left in some 'commented out test procedures'.  
 	Sometimes when things aren't working or understood it's helpful to quickly test the parts.
@@ -44,12 +44,10 @@ Set editor to 4 column tabs, fixed with font, wide screen.
 	-I revised and simplified the insertion sort and removed the credits.  
 		Heck, the first insertion sort was written before I was born, and I'm an old guy.  I think this history is interesting:
 
-			"The quicksort algorithm was developed in 1959 by Tony Hoare while in the Soviet Union, as a visiting student at Moscow 
-			State University. At that time, Hoare worked in a project on machine translation for the National Physical Laboratory. 
-			As a part of the translation process, he needed to sort the words of Russian sentences prior to looking them up in a 
-			Russian-English dictionary that was already sorted in alphabetic order on magnetic tape.[4] After recognizing that his 
-			first idea, ***insertion sort***, would be slow, he quickly came up with a new idea that was Quicksort."
+> "The quicksort algorithm was developed in 1959 by Tony Hoare while in the Soviet Union, as a visiting student at Moscow 
+> State University. At that time, Hoare worked in a project on machine translation for the National Physical Laboratory. 
+> As a part of the translation process, he needed to sort the words of Russian sentences prior to looking them up in a 
+> Russian-English dictionary that was already sorted in alphabetic order on magnetic tape.[4] After recognizing that his 
+> first idea, ***insertion sort***, would be slow, he quickly came up with a new idea that was Quicksort." - ref, see "History" at https://en.wikipedia.org/wiki/Quicksort
 
-				ref, see "History" at https://en.wikipedia.org/wiki/Quicksort
-
-	-I am also grateful to a book on the elements of coding style I was forced to read 30 years ago.
+	-I am grateful to a book on the elements of coding style I was forced to read 30 years ago which first got me thinking about non-functional coding style.
