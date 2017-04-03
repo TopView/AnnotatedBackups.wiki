@@ -1,0 +1,1 @@
+* LibreOffice 5.2.5.1 on Linux (Debian Jessie 8.5)
