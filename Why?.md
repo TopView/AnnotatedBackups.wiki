@@ -1,7 +1,3 @@
-AnnotatedBackups an on-demand, "Save & Backup" snapshots tool for LibreOffice.
-***
-
-
 Fundamentally, there are two different backup approaches.  You should probably be using both.  The author has used both types, but prefers on-demand backups for development work.
 
 * _Timed snapshots_ - Protect you when you forget to make checkpoints as you work towards step 1.
