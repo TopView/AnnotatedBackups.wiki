@@ -1,7 +1,17 @@
-[Introducing a snapshot extension for LibreOffice](https://github.com/TopView/AnnotatedBackups/wiki/1-Introducing-a-snapshot-extension-for-LibreOffice)
+**[Home](https://github.com/TopView/AnnotatedBackups/wiki)**
 
-[Installation, configuration, and testing.](https://github.com/TopView/AnnotatedBackups/wiki/2-Installation,-configuration,-and-testing.)
+* [What and why?](https://github.com/TopView/AnnotatedBackups/wiki/What-and-why%3F)
 
-[Glossary of Terms](https://github.com/TopView/AnnotatedBackups/wiki/8-Glossary-of-Terms)
+* [Features](https://github.com/TopView/AnnotatedBackups/wiki/Features)
 
-[Goals, changes, style, indenting, sorting etc.](https://github.com/TopView/AnnotatedBackups/wiki/9-Goals,-changes,-style,-indenting,-sorting-etc.)
+* [Example](https://github.com/TopView/AnnotatedBackups/wiki/Example)
+
+* [Installation, configuration, and testing.](https://github.com/TopView/AnnotatedBackups/wiki/Installation,-configuration,-and-testing.)
+
+* [Tested on](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
+
+* [Credits](https://github.com/TopView/AnnotatedBackups/wiki/Credits)
+
+* [Development goals, changes, style, indenting, sorting etc.](https://github.com/TopView/AnnotatedBackups/wiki/Goals,-changes,-style,-indenting,-sorting-etc.)
+    
+* [Glossary of Terms](https://github.com/TopView/AnnotatedBackups/wiki/Glossary-of-Terms)
