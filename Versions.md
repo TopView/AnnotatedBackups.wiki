@@ -1,4 +1,10 @@
 ### EasyTrieve
+**1.5.13**  
+Added fatal error if empty backup path.  (Could lead to main document or other file loss.)
+Added better error messages.
+Simplified and cleaned code.
+Moved from Functions to Subs
+
 **1.5.12**  
 Added warning if Tables or Queries are open which can't be closed, and may contain un-saved record edits.
 
