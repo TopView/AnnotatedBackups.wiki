@@ -1,4 +1,7 @@
 ### EasyTrieve
+**1.5.12**  
+Added warning if Tables or Queries are open which can't be closed, and may contain un-saved record edits.
+
 **1.5.11**  
 Moved dialog to ask for comment sooner, so can cancel without saving.  
 Removed illegal filename characters from comments and timestamp.  
