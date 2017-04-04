@@ -1,4 +1,7 @@
 ### EasyTrieve
+**1.5.14**  
+Removed extra, unused old test for sPath=""
+
 **1.5.13**  
 Added fatal error if empty backup path.  (Could lead to main document or other file loss.)
 Added better error messages.
