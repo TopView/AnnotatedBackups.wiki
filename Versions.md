@@ -1,4 +1,7 @@
 ### EasyTrieve
+**1.5.15**  
+Added DocName.ext as subpath into relative backup path to fix [this bug](https://github.com/TopView/AnnotatedBackups/issues/6).
+
 **1.5.14**  
 Removed extra, unused old test for sPath=""
 
