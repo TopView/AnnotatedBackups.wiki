@@ -17,4 +17,8 @@
 
 * **Multi-format** - For experts: Each backup can be saved to several different Save-as or Export formats at the same time, e.g. your Calc document can get saved to both .ods and .xlsx at the same time.
 
-* **Updates preserve settings** - To make updating easier.
+* **Updates preserve your settings** - To make updating easier.
+
+* **Install just one module** - The main module now auto-creates your settings module, adding new versions if necessary.  
+
+* **Sanity checks** - Checks that not too many backups are purged at a time, and that settings are reasonable.
