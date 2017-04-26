@@ -1,4 +1,4 @@
-#### 3) Add a 'Save & Backup' tool item to each of the LibreOffice Stardard Bars (in: Base, Calc, etc.).  
+#### Add a 'Save & Backup' tool item to each of the LibreOffice Stardard Bars (in: Base, Calc, etc.).  
 
 * a) First [click here](https://github.com/TopView/AnnotatedBackups/blob/master/Icons/AnnotatedBackups.gif) to download the AnnotatedBackups.gif icon to your desktop or somewhere.
 
