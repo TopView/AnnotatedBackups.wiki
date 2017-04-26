@@ -6,7 +6,7 @@
 
 * [Example](https://github.com/TopView/AnnotatedBackups/wiki/Example)
 
-* [Installation](https://github.com/TopView/AnnotatedBackups/wiki/Installation)
+* [Program Installation](https://github.com/TopView/AnnotatedBackups/wiki/Program-Installation)
 
 * [Configuration](https://github.com/TopView/AnnotatedBackups/wiki/Configuration)
 
