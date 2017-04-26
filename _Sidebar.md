@@ -6,8 +6,6 @@
 
 * [Example](https://github.com/TopView/AnnotatedBackups/wiki/Example)
 
-* [Versions](https://github.com/TopView/AnnotatedBackups/wiki/Versions)
-
 * [Installation](https://github.com/TopView/AnnotatedBackups/wiki/Installation)
 
 * [Configuration](https://github.com/TopView/AnnotatedBackups/wiki/Configuration)
@@ -17,6 +15,8 @@
 * [Tested on...](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
 
 * [Known issues](https://github.com/TopView/AnnotatedBackups/issues)
+
+* [Versions](https://github.com/TopView/AnnotatedBackups/wiki/Versions)
 
 * [Credits](https://github.com/TopView/AnnotatedBackups/wiki/Credits)
 
