@@ -1,5 +1,3 @@
-#### 5) Test it:
-
 * When you first click the Save & Backup icon, you are likely to get a Save As file selection request.  
   This is because the new document you created called 'Untitled', has not yet been saved.  Possibly rename it, and then save it someplace.
 
