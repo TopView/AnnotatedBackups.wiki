@@ -41,13 +41,21 @@ To install this there are a number of important steps, so please follow along cl
 
     ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/My%20Macros%20%26%20Dialogs.Standard%20-%20LibreOffice%20Basic%20AnnotatedBackups%20complete.png)
 
-  * d) Next select: AnnotatedBackupsSettings and click Edit  
+  * d) Next run it once to generate the settings file.  Click somewhere near "' --- NAME AND PURPOSE -----...", then click the Run BASIC icon.
 
-      * Paste the entire text from [AnnotatedBackupsSettings.bas](https://github.com/TopView/AnnotatedBackups/blob/master/AnnotatedBackupsSettings.bas) into the large code window.
+      ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Run-BASIC.png)
 
-      * Should look like this when done  
+  * e) Click OK here:
 
-![Should look like this when done](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/My%20Macros%20%26%20Dialogs.Standard%20-%20LibreOffice%20Basic%20AnnotatedBackupsSettings%20complete.png)
+        ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/A-settings-module-was-just-installed.png)
+
+  * f) Click OK again here:
+
+        ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Optional-filename-annotation.png)
+
+  * g) Then back in the BASIC editor, double click **Standard** on the left _twice_ (this should refresh it's list of children (Modules).  Now you should see a new AnnotatedBackupsSettings module listed.
+
+      ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Showing-new-settings-module.png)
 
 
 ***
