@@ -1,3 +1,5 @@
+#### The default settings should work for most people, but there are a few settings you can adjust: 
+
   * a) Set 'GETsPath' - This is the relative path from your document's location to your backups.  
     * In the Object Catalog pain double click on GetsPath (under My Macros & Dialogs | Standard | AnnotatedBackupsSettings)
 
