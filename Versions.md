@@ -1,3 +1,11 @@
+There are two Library Modules and each has it's own version.  
+
+* The Settings Module (named AnnotatedBackupsSettings) is currently version=1.  
+
+    If it gets updated, the original settings module will remain, and an additional settings module will be added.  It will be named AnnotatedBackupsSettingsV2, then AnnotatedBackupsSettingsV3, AnnotatedBackupsSettingsV4, etc.
+
+* Here is the version history for the Main program module (named AnnotatedBackups):
+
 ### EasyTrieve
 **1.5.16**  
 * Install only one module (not two as before).  Separate settings module is automatically created, (from template inside main module).  Retains the version interdependence from before, i.e. most of the time the program module can be updated without needing to touch the settings module.  Each have separate versions. 
