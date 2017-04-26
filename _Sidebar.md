@@ -6,11 +6,19 @@
 
 * [Example](https://github.com/TopView/AnnotatedBackups/wiki/Example)
 
-* [Program Installation](https://github.com/TopView/AnnotatedBackups/wiki/Program-Installation)
+*** 
 
-* [Configuration](https://github.com/TopView/AnnotatedBackups/wiki/Configuration)
+* Installation:
 
-* [Testing](https://github.com/TopView/AnnotatedBackups/wiki/Testing)
+  * [Main Program Installation](https://github.com/TopView/AnnotatedBackups/wiki/Main-Program-Installation)
+
+  * [Configuring Settings](https://github.com/TopView/AnnotatedBackups/wiki/Configuring-Settings)
+
+  * [Adding Menu Buttons](https://github.com/TopView/AnnotatedBackups/wiki/Adding-Menu-Buttons)
+
+  * [Testing](https://github.com/TopView/AnnotatedBackups/wiki/Testing)
+
+*** 
 
 * [Tested on...](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
 
