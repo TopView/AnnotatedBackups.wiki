@@ -24,7 +24,7 @@
 
 * [Known issues](https://github.com/TopView/AnnotatedBackups/issues)
 
-* [Versions](https://github.com/TopView/AnnotatedBackups/wiki/Versions)
+* [What's new (Versions)](https://github.com/TopView/AnnotatedBackups/wiki/What-s-new--Versions-)
 
 * [Credits](https://github.com/TopView/AnnotatedBackups/wiki/Credits)
 
