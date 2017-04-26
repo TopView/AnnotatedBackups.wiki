@@ -8,9 +8,13 @@
 
 * [Versions](https://github.com/TopView/AnnotatedBackups/wiki/Versions)
 
-* [Installation, configuration, and testing.](https://github.com/TopView/AnnotatedBackups/wiki/Installation,-configuration,-and-testing.)
+* [Installation](https://github.com/TopView/AnnotatedBackups/wiki/Installation)
 
-* [Tested on](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
+* [Configuration](https://github.com/TopView/AnnotatedBackups/wiki/Configuration)
+
+* [Testing](https://github.com/TopView/AnnotatedBackups/wiki/Testing)
+
+* [Tested on...](https://github.com/TopView/AnnotatedBackups/wiki/Tested-on)
 
 * [Known issues](https://github.com/TopView/AnnotatedBackups/issues)
 
