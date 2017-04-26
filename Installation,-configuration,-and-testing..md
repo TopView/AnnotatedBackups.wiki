@@ -53,7 +53,7 @@ To install this there are a number of important steps, so please follow along cl
 
       ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Optional-filename-annotation.png)
 
-  * g) Then back in the BASIC editor, double click **Standard** on the left _twice_ (this should refresh it's list of children (Modules).  Now you should see a new AnnotatedBackupsSettings module listed.
+  * g) Then back in the BASIC editor, double click **Standard** on the left _twice_.  This should refresh it's list of children (Modules).  Now you should see a new AnnotatedBackupsSettings module listed.
 
       ![](https://github.com/TopView/AnnotatedBackups/blob/master/Screenshots/Step%202%20Code%20installation/Showing-new-settings-module.png)
 
