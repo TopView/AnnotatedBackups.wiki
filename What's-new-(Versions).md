@@ -7,6 +7,13 @@ There are two Library Modules and each has it's own version.
 * Here is the version history for the Main program module (named AnnotatedBackups):
 
 ### EasyTrieve
+**1.5.18**  
+* Better MsgBox constants  
+
+**1.5.17**  
+* Auto close any open reports.  
+* Better test for open tables & queries for future auto-close of them.  
+
 **1.5.16**  
 * Install only one module (not two as before).  Separate settings module is automatically created, (from template inside main module).  Retains the version interdependence from before, i.e. most of the time the program module can be updated without needing to touch the settings module.  Each have separate versions. 
 * If settings do need to be updated, then automatically add a new settings version module when main code is updated and first run.  This also retains the older settings module, allowing for much easier migration of any custom settings.  
