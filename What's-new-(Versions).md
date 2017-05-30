@@ -7,6 +7,9 @@ There are two Library Modules and each has it's own version.
 * Here is the version history for the Main program module (named AnnotatedBackups):
 
 ### EasyTrieve
+**1.5.20**
+* Now also backup the My Macros tree of shared BASIC modules.  It's put into the standard LO backups directory.  Each new copy of this subdirectory tree is given the same timestamp and comment that the document backups are given.  And the same limit that is used to purge older document backups is used for this set of backups.
+
 **1.5.19**
 * Upgraded backup naming style:  
 	'older naming style:	  ToGet--2017-05-07_22:20:16.odb   
