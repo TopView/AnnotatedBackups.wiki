@@ -7,6 +7,16 @@ There are two Library Modules and each has it's own version.
 * Here is the version history for the Main program module (named AnnotatedBackups):
 
 ### EasyTrieve
+**1.5.19**
+* Upgraded backup naming style:  
+	'older naming style:	  ToGet--2017-05-07_22:20:16.odb   
+	'newer naming style:  ToGet.odb--2017-05-07_22:20:16.odb
+   (inserted extra .ext to make it easier to un-timestamp name)   
+
+* Added RenameOlderBackups to upgrade older backup filenames to new filename style  
+* Removed unused iLenBackupName from PruneBackupsToMaxSize  
+* Improved heuristic to test for deletable backups  
+
 **1.5.18**  
 * Better MsgBox constants  
 
