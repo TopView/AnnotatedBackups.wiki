@@ -7,6 +7,9 @@ There are two Library Modules and each has it's own version.
 * Here is the version history for the Main program module (named AnnotatedBackups):
 
 ### EasyTrieve
+**1.5.22**
+* Allows Forms or Reports to contain folders, possibly nested folders.
+
 **1.5.21**  
 * Added document name to My Macros backup sub name (just so we know where the backup came from).  
 * Improved input prompt for comment.  
